@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  mode: debug  # debug | release
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: zhang2006527
+  dbname: ygj
+  sslmode: disable
+
+redis:
+  addr: localhost:6379
+  password: ""
+  db: 0
+
+jwt:
+  secret: your-jwt-secret-change-in-production
+  expire_hours: 168  # 7 days
+
+ai:
+  baidu_api_key: KnJ8ojZElUHjmKY53y3By3Ut
+  baidu_secret_key: T1SCENCRw3qLyuI8RE9SEQZN0CbobnsT
+  qwen_api_key: sk-2323855604064d22b075f4e15d02f4b8
